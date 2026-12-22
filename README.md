@@ -184,6 +184,8 @@ A project where I try to explore my creativity in the design area, playing with 
 
 [![GitHub trophies](https://github-profile-trophy.vercel.app/?username=Deobap73)](https://github.com/ryo-ma/github-profile-trophy)
 
+[![trophy](https://github-profile-trophy.vercel.app/?username=Deobap73=ryo-ma&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+
 ## 📌 Featured Public Repositories
 
 [![The-Human-Tech-Blog-React](https://github-stats-extended.vercel.app/api/pin?username=Deobap73&repo=The-Human-Tech-Blog-React&description_lines_count=2&theme_light=light_github_repocard&theme_dark=dark_github_repocard)](https://github.com/Deobap73/The-Human-Tech-Blog-React)
