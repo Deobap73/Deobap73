@@ -182,9 +182,7 @@ A project where I try to explore my creativity in the design area, playing with 
 
 ## 🏆 GitHub Trophies
 
-[![GitHub trophies](https://github-profile-trophy.vercel.app/?username=Deobap73)](https://github.com/ryo-ma/github-profile-trophy)
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Deobap73=ryo-ma&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub trophies](https://gitshine.com/trophy?username=Deobap73)](https://gitshine.com/github-profile-trophy-alternative)
 
 ## 📌 Featured Public Repositories
 
