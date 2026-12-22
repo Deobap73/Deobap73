@@ -160,7 +160,9 @@ A project where I try to explore my creativity in the design area, playing with 
 
 ## 📊 GitHub Statistics
 
-[![GitHub statistics and contributions](https://github-stats-extended.vercel.app/api?username=Deobap73&show_icons=true&include_all_commits=true&contribs_include_own_repos=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&number_format=long&show=contributions,all_time_contribs,reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_authored,prs_commented,prs_reviewed,issues_authored,issues_commented&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub statistics and contributions](https://github-stats-extended.vercel.app/api?username=Deobap73&rank_icon=github&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github)
+
+
 
 [![Most used programming languages](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=donut-vertical&langs_count=10&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
 
