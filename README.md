@@ -158,11 +158,47 @@ A project where I try to explore my creativity in the design area, playing with 
 
 
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Deobap73)](https://github.com/anuraghazra/github-readme-stats)   
+## 📊 GitHub Statistics
 
+[![GitHub statistics and contributions](https://github-stats-extended.vercel.app/api?username=Deobap73&show_icons=true&include_all_commits=true&number_format=long&show=contributions,all_time_contribs,reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_authored,prs_commented,prs_reviewed,issues_authored,issues_commented&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
 
-![GitHub streak stats](https://streak-stats.demolab.com/?user=Deobap73)  &nbsp;&nbsp;&nbsp;&nbsp;  ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Deobap73&show_icons=true&count_private=true)  
+[![Most used programming languages](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=donut-vertical&langs_count=10&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Deobap73)](https://github.com/ryo-ma/github-profile-trophy)
+<details>
+<summary>Alternative language statistics views</summary>
 
+[![Languages by percentage, horizontal bars](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=normal&langs_count=10&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![Compact language breakdown](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=compact&langs_count=10&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![Language donut chart](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=donut&langs_count=10&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![Language pie chart](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=pie&langs_count=10&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
 
+</details>
+
+## 🔥 Contribution Streak
+
+![GitHub streak stats](https://streak-stats.demolab.com/?user=Deobap73)
+
+## 🏆 GitHub Trophies
+
+[![GitHub trophies](https://github-profile-trophy.vercel.app/?username=Deobap73)](https://github.com/ryo-ma/github-profile-trophy)
+
+## 📌 Featured Public Repositories
+
+[![The-Human-Tech-Blog-React](https://github-stats-extended.vercel.app/api/pin?username=Deobap73&repo=The-Human-Tech-Blog-React&description_lines_count=2&theme_light=light_github_repocard&theme_dark=dark_github_repocard)](https://github.com/Deobap73/The-Human-Tech-Blog-React)
+[![The-Human-Tech-Blog-Server](https://github-stats-extended.vercel.app/api/pin?username=Deobap73&repo=The-Human-Tech-Blog-Server&description_lines_count=2&theme_light=light_github_repocard&theme_dark=dark_github_repocard)](https://github.com/Deobap73/The-Human-Tech-Blog-Server)
+[![PersonalWebSite](https://github-stats-extended.vercel.app/api/pin?username=Deobap73&repo=PersonalWebSite&description_lines_count=2&theme_light=light_github_repocard&theme_dark=dark_github_repocard)](https://github.com/Deobap73/PersonalWebSite)
+[![AI-image-generator-Server-Side](https://github-stats-extended.vercel.app/api/pin?username=Deobap73&repo=AI-image-generator-Server-Side&description_lines_count=2&theme_light=light_github_repocard&theme_dark=dark_github_repocard)](https://github.com/Deobap73/AI-image-generator-Server-Side)
+[![multi-agent-obsidian-vault](https://github-stats-extended.vercel.app/api/pin?username=Deobap73&repo=multi-agent-obsidian-vault&description_lines_count=2&theme_light=light_github_repocard&theme_dark=dark_github_repocard)](https://github.com/Deobap73/multi-agent-obsidian-vault)
+[![PythonScript-ImageConverter](https://github-stats-extended.vercel.app/api/pin?username=Deobap73&repo=PythonScript-ImageConverter&description_lines_count=2&theme_light=light_github_repocard&theme_dark=dark_github_repocard)](https://github.com/Deobap73/PythonScript-ImageConverter)
+
+<!--
+Optional GitHub Stats Extended cards. Activate only after confirming the corresponding public account or gist.
+WakaTime requires a public WakaTime profile with public coding time and language statistics.
+Replace WAKATIME_USERNAME with the actual WakaTime username:
+[![WakaTime coding activity](https://github-stats-extended.vercel.app/api/wakatime?username=WAKATIME_USERNAME&layout=compact&theme_light=light_github&theme_dark=dark_github)](https://wakatime.com/@WAKATIME_USERNAME)
+
+Gist Pin requires an actual public gist ID owned by this profile:
+[![Public gist](https://github-stats-extended.vercel.app/api/gist?id=GIST_ID&show_owner=true&theme_light=light_github_repocard&theme_dark=dark_github_repocard)](https://gist.github.com/Deobap73/GIST_ID)
+-->
+
+<sub>Statistics, language cards and repository cards powered by [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended). Language statistics describe the code in eligible repositories, not individual proficiency. Public statistics may not reflect private repository activity.</sub>
