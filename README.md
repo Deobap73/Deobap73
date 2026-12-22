@@ -160,17 +160,17 @@ A project where I try to explore my creativity in the design area, playing with 
 
 ## 📊 GitHub Statistics
 
-[![GitHub statistics and contributions](https://github-stats-extended.vercel.app/api?username=Deobap73&show_icons=true&include_all_commits=true&number_format=long&show=contributions,all_time_contribs,reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_authored,prs_commented,prs_reviewed,issues_authored,issues_commented&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub statistics and contributions](https://github-stats-extended.vercel.app/api?username=Deobap73&show_icons=true&include_all_commits=true&contribs_include_own_repos=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&number_format=long&show=contributions,all_time_contribs,reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_authored,prs_commented,prs_reviewed,issues_authored,issues_commented&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
 
-[![Most used programming languages](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=donut-vertical&langs_count=10&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![Most used programming languages](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=donut-vertical&langs_count=10&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
 
 <details>
 <summary>Alternative language statistics views</summary>
 
-[![Languages by percentage, horizontal bars](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=normal&langs_count=10&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
-[![Compact language breakdown](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=compact&langs_count=10&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
-[![Language donut chart](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=donut&langs_count=10&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
-[![Language pie chart](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=pie&langs_count=10&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![Languages by percentage, horizontal bars](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=normal&langs_count=10&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![Compact language breakdown](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=compact&langs_count=10&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![Language donut chart](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=donut&langs_count=10&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
+[![Language pie chart](https://github-stats-extended.vercel.app/api/top-langs?username=Deobap73&layout=pie&langs_count=10&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
 
 </details>
 
@@ -201,4 +201,4 @@ Gist Pin requires an actual public gist ID owned by this profile:
 [![Public gist](https://github-stats-extended.vercel.app/api/gist?id=GIST_ID&show_owner=true&theme_light=light_github_repocard&theme_dark=dark_github_repocard)](https://gist.github.com/Deobap73/GIST_ID)
 -->
 
-<sub>Statistics, language cards and repository cards powered by [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended). Language statistics describe the code in eligible repositories, not individual proficiency. Public statistics may not reflect private repository activity.</sub>
+<sub>Statistics, language cards and repository cards powered by [GitHub Stats Extended](https://github.com/stats-organization/github-stats-extended). Language statistics describe the code in eligible repositories, not individual proficiency. Private contributions are included where permitted by GitHub profile visibility and the statistics provider's authorized access. Private repository names and source code are not displayed here.</sub>
